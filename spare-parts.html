@@ -18,10 +18,6 @@
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Route Redirection to Services Page -->
-  <meta http-equiv="refresh" content="0; url=services.html#service-parts" />
-  <script>window.location.replace("services.html#service-parts");</script>
-
   <!-- Favicon and Brand Icons -->
   <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
@@ -70,9 +66,9 @@
       <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
         <ul class="nav-list">
           <li><a href="index.html" class="nav-link">HOME</a></li>
-          <li><a href="services.html" class="nav-link">SERVICES</a></li>
-          <li><a href="equipment.html" class="nav-link">EQUIPMENT</a></li>
           <li><a href="about.html" class="nav-link">ABOUT US</a></li>
+          <li><a href="services.html" class="nav-link">SERVICES</a></li>
+          <li><a href="equipment.html" class="nav-link">RENTAL</a></li>
           <li><a href="spare-parts.html" class="nav-link active">SPARE PARTS</a></li>
           <li><a href="contact.html" class="nav-link">CONTACT</a></li>
         </ul>
@@ -103,14 +99,17 @@
         </div>
         <ul class="mobile-nav-list">
           <li><a href="index.html" class="mobile-nav-link">HOME</a></li>
-          <li><a href="services.html" class="mobile-nav-link">SERVICES</a></li>
-          <li><a href="equipment.html" class="mobile-nav-link">EQUIPMENT &amp; RENTAL</a></li>
           <li><a href="about.html" class="mobile-nav-link">ABOUT US</a></li>
-          <li><a href="spare-parts.html" class="mobile-nav-link">FORKLIFT SPARE PARTS</a></li>
-          <li><a href="contact.html" class="mobile-nav-link">CONTACT &amp; ENQUIRY</a></li>
+          <li><a href="services.html" class="mobile-nav-link">SERVICES</a></li>
+          <li><a href="equipment.html" class="mobile-nav-link">FORKLIFT RENTAL</a></li>
+          <li><a href="spare-parts.html" class="mobile-nav-link">SPARE PARTS</a></li>
+          <li><a href="contact.html" class="mobile-nav-link">CONTACT US</a></li>
         </ul>
         <div class="mobile-drawer-cta">
           <a href="contact.html" class="btn btn-primary btn-block">GET A QUOTE ↗</a>
+          <a href="tel:+918780829875" class="btn btn-secondary btn-block">
+            <i data-lucide="phone"></i> Call Now: +91 87808 29875
+          </a>
         </div>
       </div>
     </div>
@@ -126,8 +125,8 @@
         KEEP YOUR EQUIPMENT RUNNING. <span class="text-accent-red">GENUINE FORKLIFT PARTS.</span>
       </h1>
       <p class="page-hero-desc">
-        Quality replacement components and forklift spare parts to support maintenance, overhaul, and repair
-        requirements with immediate warehouse dispatch.
+        Forklift spare parts and replacement components for maintenance and repair requirements — Forks, Tyres, Hydraulic
+        Parts, Filters, Brake Parts, Engine Parts, Chains, Mast Components, Electrical Parts &amp; Other Forklift Parts.
       </p>
     </div>
   </section>
@@ -490,7 +489,7 @@
               </div>
             </div>
             <div style="margin-top: 20px;">
-              <a href="contact.html?part=Accessories" class="btn btn-outline btn-block"
+              <a href="contact.html?part=Other+Forklift+Parts" class="btn btn-outline btn-block"
                 style="font-size: 13px; padding: 10px;">
                 <span>Enquire Price</span>
                 <i data-lucide="arrow-right"></i>
@@ -554,11 +553,11 @@
           <h4 class="footer-title">PAGES</h4>
           <ul class="footer-links">
             <li><a href="index.html">HOME</a></li>
-            <li><a href="services.html">SERVICES</a></li>
-            <li><a href="equipment.html">EQUIPMENT &amp; RENTAL</a></li>
             <li><a href="about.html">ABOUT US</a></li>
+            <li><a href="services.html">SERVICES</a></li>
+            <li><a href="equipment.html">FORKLIFT RENTAL</a></li>
             <li><a href="spare-parts.html">SPARE PARTS</a></li>
-            <li><a href="contact.html">CONTACT &amp; ENQUIRY</a></li>
+            <li><a href="contact.html">CONTACT US</a></li>
           </ul>
         </div>
 
@@ -593,6 +592,23 @@
       </div>
     </div>
   </footer>
+
+  <!-- ==================== MOBILE FLOATING QUICK ACTION BAR ==================== -->
+  <aside class="mobile-floating-bar" aria-label="Quick Action Buttons">
+    <a href="tel:+918780829875" class="mob-float-btn mob-call">
+      <i data-lucide="phone"></i>
+      <span>Call</span>
+    </a>
+    <a href="https://wa.me/918780829875?text=Hello%20Shree%20Rang%20Krupa%20Enterprise%2C%20I%20need%20a%20forklift%20quote" target="_blank"
+      rel="noopener noreferrer" class="mob-float-btn mob-wa">
+      <i data-lucide="message-square"></i>
+      <span>WhatsApp</span>
+    </a>
+    <a href="contact.html" class="mob-float-btn mob-quote">
+      <i data-lucide="file-text"></i>
+      <span>Quote</span>
+    </a>
+  </aside>
 
   <script src="app.js"></script>
 </body>
