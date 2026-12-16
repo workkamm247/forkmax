@@ -358,7 +358,7 @@ if (enquiryForm) {
           const waMessage = encodeURIComponent(
             `Hello SHREE RANG KRUPA ENTERPRISE, I just submitted an enquiry:\n*Name:* ${nameVal}\n*Phone:* ${phoneVal}\n*Service:* ${serviceVal}\n*Details:* ${msgVal}`
           );
-          successWhatsAppLink.href = `https://wa.me/918780829875?text=${waMessage}`;
+          successWhatsAppLink.href = `https://wa.me/919574399873?text=${waMessage}`;
         }
       }
 
